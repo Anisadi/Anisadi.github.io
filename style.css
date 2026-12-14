@@ -1,0 +1,3583 @@
+
+/* ==========================================
+   ANISA DIAN ISLAMI
+   SHARED EDITORIAL DESIGN SYSTEM
+   ========================================== */
+
+:root {
+
+    --navy: #071f38;
+    --blue: #17638a;
+    --text: #354354;
+    --light: #f1f4f6;
+    --white: #ffffff;
+    --border: #dce2e8;
+
+}
+
+
+/* ==========================================
+   GLOBAL SETTINGS
+   ========================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+
+    margin: 0;
+    padding: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+
+    color: var(--text);
+    background: var(--white);
+
+}
+
+h1,
+h2,
+h3 {
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: normal;
+    color: var(--navy);
+    line-height: 1.2;
+
+}
+
+h1 {
+    font-size: clamp(42px, 5.5vw, 88px);
+}
+
+h2 {
+
+    font-size: clamp(32px, 3.8vw, 56px);
+    margin: 20px 0 30px;
+
+}
+
+h3 {
+
+    font-size: 28px;
+    margin: 15px 0;
+
+}
+
+p {
+    margin: 0 0 20px;
+}
+
+a {
+
+    color: var(--navy);
+    text-decoration: none;
+
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    max-width: 100%;
+}
+
+.eyebrow {
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    line-height: 1.6;
+
+}
+
+
+/* ==========================================
+   NAVIGATION
+   ========================================== */
+
+.navigation {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    min-height: 72px;
+    padding: 18px 6%;
+
+    background: var(--white);
+
+}
+
+.brand {
+
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    color: var(--navy);
+
+}
+
+nav {
+
+    display: flex;
+    align-items: center;
+    gap: 32px;
+
+}
+
+nav a {
+
+    font-size: 15px;
+    color: var(--navy);
+
+}
+
+nav a:hover {
+
+    text-decoration: underline;
+    text-underline-offset: 5px;
+
+}
+
+
+/* ==========================================
+   BRISBANE SKYLINE HERO
+   ========================================== */
+
+.hero {
+
+    min-height: calc(100vh - 72px);
+
+    display: flex;
+    align-items: center;
+
+    padding: 100px 9%;
+
+    background-color: var(--navy);
+
+    background-image:
+
+        linear-gradient(
+            90deg,
+            rgba(7, 31, 56, 0.90),
+            rgba(7, 31, 56, 0.48)
+        ),
+
+        url("assets/images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: var(--white);
+
+}
+
+.hero-content {
+
+    width: 100%;
+    max-width: 920px;
+
+}
+
+.hero .eyebrow {
+
+    color: var(--white);
+    margin-bottom: 35px;
+
+}
+
+.hero h1 {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(42px, 5.5vw, 88px);
+    font-weight: normal;
+
+    line-height: 1.2;
+
+    color: var(--white);
+
+    margin: 0 0 35px;
+
+}
+
+.hero-description,
+.hero-content > p:not(.eyebrow) {
+
+    max-width: 750px;
+
+    font-size: clamp(18px, 1.4vw, 22px);
+    line-height: 1.7;
+
+    color: var(--white);
+
+    margin-bottom: 30px;
+
+}
+
+.button {
+
+    display: inline-block;
+
+    background: var(--white);
+    color: var(--navy);
+
+    font-size: 17px;
+    font-weight: bold;
+
+    padding: 17px 30px;
+    margin-top: 15px;
+
+    transition: background 0.2s ease;
+
+}
+
+.button:hover {
+
+    background: #e5edf4;
+    text-decoration: none;
+
+}
+
+
+/* ==========================================
+   SHARED SECTION LAYOUT
+   ========================================== */
+
+.section,
+.introduction,
+.insights,
+.technology {
+
+    padding: 85px 9%;
+
+}
+
+.section-inner {
+
+    max-width: 1440px;
+    margin: 0 auto;
+
+}
+
+.section .eyebrow,
+.introduction .eyebrow,
+.insights .eyebrow,
+.technology .eyebrow {
+
+    color: var(--blue);
+
+}
+
+.introduction,
+.technology,
+.muted {
+
+    background: var(--light);
+
+}
+
+.introduction > p,
+.lead {
+
+    max-width: 1000px;
+
+    font-size: 18px;
+    line-height: 1.9;
+
+}
+
+.introduction > .eyebrow {
+
+    font-size: 12px;
+
+}
+
+.insights {
+
+    background: var(--white);
+
+}
+
+.text-link {
+
+    display: inline-block;
+
+    color: var(--blue);
+
+    font-size: 15px;
+    font-weight: bold;
+
+    text-underline-offset: 5px;
+
+}
+
+
+/* ==========================================
+   FEATURED INSIGHTS
+   EDITORIAL PROJECT CARDS
+   ========================================== */
+
+.project-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 35px;
+    margin-top: 45px;
+
+    align-items: stretch;
+
+}
+
+.project {
+
+    display: flex;
+    flex-direction: column;
+
+    min-width: 0;
+
+    background: var(--white);
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+.project img {
+
+    display: block;
+
+    width: 100%;
+    aspect-ratio: 16 / 10;
+
+    object-fit: cover;
+
+    transition: opacity 0.2s ease;
+
+}
+
+.project img:hover {
+
+    opacity: 0.9;
+
+}
+
+.project-content {
+
+    display: flex;
+    flex-direction: column;
+
+    flex: 1;
+
+    padding: 25px 0 30px;
+
+}
+
+.project-content .eyebrow {
+
+    font-size: 11px;
+    color: var(--blue);
+
+    margin-bottom: 12px;
+
+}
+
+.project-content h3 {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(25px, 2.3vw, 35px);
+    font-weight: normal;
+
+    line-height: 1.25;
+
+    color: var(--navy);
+
+    margin: 0 0 18px;
+
+}
+
+.project-content h3 a {
+
+    color: var(--navy);
+
+}
+
+.project-content h3 a:hover {
+
+    color: var(--blue);
+
+    text-decoration: underline;
+    text-underline-offset: 5px;
+
+}
+
+.project-content p {
+
+    font-size: 16px;
+    line-height: 1.8;
+
+}
+
+.project-content .project-subtitle {
+
+    font-size: 13px;
+    font-weight: bold;
+
+    color: var(--blue);
+
+    margin-bottom: 15px;
+
+}
+
+.project-content .text-link {
+
+    margin-top: auto;
+    padding-top: 15px;
+
+}
+
+
+/* ==========================================
+   ABOUT PAGE — AREAS OF EXPERTISE
+   ========================================== */
+
+.expertise-grid,
+.skills-grid,
+.about-projects {
+
+    display: grid;
+
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+
+    gap: 30px;
+    margin-top: 40px;
+
+    align-items: stretch;
+
+}
+
+.expertise-card,
+.skill-card,
+.editorial-card {
+
+    min-width: 0;
+
+    padding: 30px;
+
+    background: var(--white);
+
+    border-top: 3px solid var(--blue);
+
+}
+
+.expertise-card {
+
+    background: var(--light);
+
+}
+
+.expertise-number,
+.step-number {
+
+    display: block;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 40px;
+
+    color: var(--blue);
+
+    margin-bottom: 18px;
+
+}
+
+.expertise-card h3,
+.skill-card h3,
+.editorial-card h3 {
+
+    font-size: 27px;
+    margin: 0 0 18px;
+
+}
+
+.expertise-card p,
+.skill-card p,
+.editorial-card p {
+
+    font-size: 16px;
+    line-height: 1.8;
+
+}
+
+.expertise-card ul {
+
+    padding-left: 18px;
+
+    font-size: 15px;
+    line-height: 1.9;
+
+}
+
+
+/* ==========================================
+   ABOUT PAGE — ANALYTICAL APPROACH
+   ========================================== */
+
+.approach-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+
+    gap: 35px;
+    margin-top: 45px;
+
+}
+
+.approach-grid article,
+.approach-grid .editorial-card {
+
+    min-width: 0;
+
+    background: transparent;
+
+    border-top: 3px solid var(--blue);
+
+    padding: 25px 0;
+
+}
+
+.approach-grid span {
+
+    display: block;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 42px;
+
+    color: var(--blue);
+
+    margin-bottom: 18px;
+
+}
+
+.approach-grid h3 {
+
+    font-size: 28px;
+    margin: 0 0 15px;
+
+}
+
+.approach-grid p {
+
+    font-size: 16px;
+    line-height: 1.8;
+
+    margin: 0;
+
+}
+
+
+/* ==========================================
+   ABOUT PAGE — CERTIFICATIONS
+   ========================================== */
+
+.certification-grid {
+
+    display: grid;
+
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+
+    gap: 30px;
+    margin-top: 40px;
+
+}
+
+.certification-card {
+
+    padding: 35px;
+
+    background: var(--light);
+
+    border-left: 4px solid var(--blue);
+
+}
+
+.certification-card h3 {
+
+    font-size: 28px;
+
+}
+
+.certification-card p {
+
+    font-size: 16px;
+
+}
+
+.about-container {
+
+    padding: 40px 9%;
+
+}
+
+.about-section {
+
+    padding: 50px 0;
+
+    border-bottom: 1px solid var(--border);
+
+}
+
+.about-projects a {
+
+    display: block;
+
+    padding: 25px;
+
+    border-top: 3px solid var(--blue);
+    background: var(--light);
+
+}
+
+
+/* ==========================================
+   CASE STUDY PAGES
+   ========================================== */
+
+.article-header {
+
+    background: var(--navy);
+    color: var(--white);
+
+    padding: 85px 9%;
+
+}
+
+.article-header h1 {
+
+    max-width: 1100px;
+
+    color: var(--white);
+
+    font-size: clamp(38px, 5vw, 68px);
+
+}
+
+.article-header p {
+
+    max-width: 900px;
+
+}
+
+.article-body {
+
+    max-width: 1300px;
+
+    margin: 0 auto;
+    padding: 70px 6%;
+
+}
+
+.article-body h2 {
+
+    font-size: clamp(30px, 3vw, 42px);
+
+    margin-top: 55px;
+
+}
+
+.article-body h3 {
+
+    font-size: 28px;
+
+}
+
+.article-body p {
+
+    font-size: 17px;
+    line-height: 1.9;
+
+}
+
+.article-body img {
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+}
+
+figure {
+
+    margin: 35px 0;
+
+}
+
+figcaption {
+
+    font-size: 13px;
+
+    color: #64748b;
+
+    margin-top: 12px;
+
+}
+
+table {
+
+    width: 100%;
+    border-collapse: collapse;
+
+    margin: 30px 0;
+
+}
+
+th,
+td {
+
+    padding: 14px;
+
+    border: 1px solid var(--border);
+
+    text-align: left;
+
+}
+
+th {
+
+    background: var(--light);
+    color: var(--navy);
+
+}
+
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+
+footer {
+
+    padding: 70px 9%;
+
+    background: var(--navy);
+    color: var(--white);
+
+}
+
+footer h2 {
+
+    color: var(--white);
+
+}
+
+footer a {
+
+    color: var(--white);
+
+}
+
+.footer-links,
+.contact-links {
+
+    display: flex;
+    flex-wrap: wrap;
+
+    gap: 30px;
+
+    margin-top: 30px;
+
+}
+
+.copyright {
+
+    font-size: 12px;
+
+    opacity: 0.7;
+
+    margin-top: 45px;
+
+}
+
+
+/* ==========================================
+   TABLET RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 1050px) {
+
+    .hero {
+
+        min-height: 650px;
+        padding: 80px 7%;
+
+    }
+
+    .section,
+    .introduction,
+    .insights,
+    .technology {
+
+        padding: 65px 7%;
+
+    }
+
+    .project-grid,
+    .expertise-grid,
+    .skills-grid,
+    .approach-grid,
+    .about-projects {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVE DESIGN
+   ========================================== */
+
+@media (max-width: 640px) {
+
+    .navigation {
+
+        flex-direction: column;
+        align-items: flex-start;
+
+        gap: 15px;
+
+        padding: 20px 6%;
+
+    }
+
+    nav {
+
+        flex-wrap: wrap;
+
+        gap: 18px;
+
+    }
+
+    .hero {
+
+        min-height: auto;
+
+        padding: 70px 6%;
+
+    }
+
+    .hero h1 {
+
+        font-size: clamp(36px, 9vw, 48px);
+
+    }
+
+    .hero-description {
+
+        font-size: 17px;
+
+    }
+
+    .section,
+    .introduction,
+    .insights,
+    .technology {
+
+        padding: 50px 6%;
+
+    }
+
+    .project-grid,
+    .expertise-grid,
+    .skills-grid,
+    .approach-grid,
+    .certification-grid,
+    .about-projects {
+
+        grid-template-columns: 1fr;
+
+        gap: 30px;
+
+    }
+
+    .article-header {
+
+        padding: 55px 6%;
+
+    }
+
+    .article-body {
+
+        padding: 35px 6%;
+
+        overflow-wrap: anywhere;
+
+    }
+
+    footer {
+
+        padding: 50px 6%;
+
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+}
+
+/* ==========================================
+   CASE STUDY — EDITORIAL DESIGN SYSTEM
+   ANISA DIAN ISLAMI
+   ========================================== */
+
+
+/* ARTICLE HEADLINE */
+
+.case-study-page .article-header {
+
+    background: #071f38;
+    color: #ffffff;
+
+    padding: 90px 9% 65px;
+
+}
+
+.case-study-page .article-header .eyebrow {
+
+    color: #ffffff;
+    font-size: 12px;
+    letter-spacing: 2px;
+
+    margin-bottom: 30px;
+
+}
+
+.case-study-page .article-header h1 {
+
+    max-width: 1100px;
+
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(40px, 5vw, 76px);
+    font-weight: normal;
+    line-height: 1.15;
+
+    color: #ffffff;
+
+    margin: 0 0 30px;
+
+}
+
+.case-study-page .article-subtitle {
+
+    max-width: 900px;
+
+    font-size: clamp(18px, 1.5vw, 23px);
+    line-height: 1.7;
+
+    color: #e1e9ef;
+
+}
+
+.case-study-page .article-meta {
+
+    margin-top: 35px;
+    padding-top: 25px;
+
+    border-top: 1px solid rgba(255,255,255,0.25);
+
+    font-size: 14px;
+    color: #dce6ee;
+
+}
+
+
+/* ARTICLE COVER */
+
+.case-study-page .article-cover {
+
+    width: 100%;
+    height: clamp(220px, 30vw, 450px);
+
+    overflow: hidden;
+
+}
+
+.case-study-page .article-cover img {
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+}
+
+
+/* ARTICLE CONTENT */
+
+.case-study-page .article-body {
+
+    width: 100%;
+    max-width: 1500px;
+
+    margin: 0 auto;
+    padding: 65px 9%;
+
+}
+
+.case-study-page .article-body h2 {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(30px, 3.4vw, 48px);
+    font-weight: normal;
+    line-height: 1.25;
+
+    color: #071f38;
+
+    margin: 15px 0 30px;
+
+}
+
+.case-study-page .article-body h3 {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 27px;
+    font-weight: normal;
+
+    color: #071f38;
+
+    line-height: 1.3;
+
+}
+
+.case-study-page .article-body p {
+
+    font-size: 17px;
+    line-height: 1.85;
+
+    color: #354354;
+
+}
+
+.case-study-page .article-body .eyebrow {
+
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    color: #17638a;
+
+}
+
+
+/* EXECUTIVE SUMMARY */
+
+.case-study-page .executive-summary {
+
+    background: #f1f4f6;
+
+    padding: 40px 45px;
+
+    border-left: 4px solid #17638a;
+
+    margin-bottom: 60px;
+
+}
+
+.case-study-page .executive-summary p:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* ARTICLE SECTIONS */
+
+.case-study-page .case-section {
+
+    padding: 50px 0;
+
+    border-top: 1px solid #dce2e8;
+
+}
+
+.case-study-page .article-list {
+
+    padding-left: 22px;
+
+    font-size: 17px;
+    line-height: 1.9;
+
+    color: #354354;
+
+}
+
+.case-study-page .article-list li {
+
+    margin-bottom: 12px;
+
+}
+
+
+/* BUSINESS QUESTION CARDS */
+
+.case-study-page .question-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    margin-top: 35px;
+
+}
+
+.case-study-page .question-card {
+
+    min-width: 0;
+
+    padding: 25px;
+
+    background: #f1f4f6;
+
+    border-top: 3px solid #17638a;
+
+}
+
+.case-study-page .question-card h3 {
+
+    margin: 0 0 15px;
+
+}
+
+.case-study-page .question-card p {
+
+    font-size: 16px;
+
+    margin-bottom: 0;
+
+}
+
+.case-study-page .step-number {
+
+    display: block;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 40px;
+
+    color: #17638a;
+
+    margin-bottom: 15px;
+
+}
+
+
+/* METHODOLOGY */
+
+.case-study-page .methodology-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    margin: 35px 0;
+
+}
+
+.case-study-page .methodology-card {
+
+    min-width: 0;
+
+    border-top: 3px solid #17638a;
+
+    padding-top: 20px;
+
+}
+
+.case-study-page .methodology-card p {
+
+    font-size: 16px;
+
+}
+
+.case-study-page .formula {
+
+    background: #f1f4f6;
+
+    padding: 20px;
+
+    color: #071f38;
+
+    font-size: 14px;
+    line-height: 1.8;
+
+    overflow-wrap: anywhere;
+
+}
+
+.case-study-page .formula-large {
+
+    background: #f1f4f6;
+
+    border-left: 4px solid #17638a;
+
+    padding: 30px;
+
+    margin: 30px 0;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 23px;
+    line-height: 1.6;
+
+    color: #071f38;
+
+}
+
+.case-study-page .methodology-note {
+
+    font-size: 14px !important;
+
+    color: #64748b !important;
+
+    font-style: italic;
+
+}
+
+
+/* EXHIBITS AND VISUALISATIONS */
+
+.case-study-page .exhibit {
+
+    margin: 40px 0;
+
+    padding: 30px 0;
+
+    border-top: 2px solid #071f38;
+
+    border-bottom: 1px solid #dce2e8;
+
+}
+
+.case-study-page .exhibit-label {
+
+    font-size: 11px !important;
+
+    font-weight: bold;
+    letter-spacing: 2px;
+
+    color: #17638a !important;
+
+    margin-bottom: 10px;
+
+}
+
+.case-study-page .exhibit h3 {
+
+    font-size: 28px;
+
+    margin: 10px 0 25px;
+
+}
+
+.case-study-page .exhibit img {
+
+    display: block;
+
+    width: 100%;
+    max-width: 100%;
+
+    height: auto;
+
+    object-fit: contain;
+
+    margin: 25px auto;
+
+}
+
+.case-study-page .exhibit figcaption {
+
+    font-size: 13px;
+    line-height: 1.7;
+
+    color: #64748b;
+
+}
+
+.case-study-page .architecture-exhibit img {
+
+    cursor: zoom-in;
+
+}
+
+
+/* COMMERCIAL INSIGHT PANEL */
+
+.case-study-page .insight-panel {
+
+    background: #f1f4f6;
+
+    border-left: 4px solid #17638a;
+
+    padding: 30px;
+
+    margin: 30px 0;
+
+}
+
+.case-study-page .insight-panel h3 {
+
+    margin-top: 0;
+
+}
+
+.case-study-page .insight-panel p:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* STRATEGIC RECOMMENDATIONS */
+
+.case-study-page .strategy-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 25px;
+
+    margin: 35px 0;
+
+}
+
+.case-study-page .strategy-card {
+
+    min-width: 0;
+
+    background: #f1f4f6;
+
+    border-top: 3px solid #17638a;
+
+    padding: 30px;
+
+}
+
+.case-study-page .strategy-card h3 {
+
+    margin: 0 0 15px;
+
+}
+
+.case-study-page .strategy-card p {
+
+    font-size: 16px;
+
+}
+
+.case-study-page .recommendation {
+
+    padding: 25px 0;
+
+    border-bottom: 1px solid #dce2e8;
+
+}
+
+.case-study-page .recommendation h3 {
+
+    margin-top: 0;
+
+}
+
+
+/* MEDALLION ARCHITECTURE */
+
+.case-study-page .medallion-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 25px;
+
+    margin: 40px 0;
+
+}
+
+.case-study-page .medallion-card {
+
+    min-width: 0;
+
+    padding: 30px;
+
+    background: #f1f4f6;
+
+    border-top: 5px solid #17638a;
+
+}
+
+.case-study-page .medallion-card.bronze {
+
+    border-top-color: #a66b43;
+
+}
+
+.case-study-page .medallion-card.silver {
+
+    border-top-color: #8996a3;
+
+}
+
+.case-study-page .medallion-card.gold {
+
+    border-top-color: #b69a45;
+
+}
+
+.case-study-page .medallion-card h3 {
+
+    font-size: 35px;
+
+    margin: 10px 0;
+
+}
+
+.case-study-page .medallion-card .layer-subtitle {
+
+    font-weight: bold;
+
+    font-size: 15px;
+
+    color: #17638a;
+
+}
+
+.case-study-page .medallion-card ul {
+
+    padding-left: 18px;
+
+    font-size: 15px;
+
+    line-height: 1.9;
+
+}
+
+
+/* TECHNICAL DOCUMENTATION */
+
+.case-study-page .technical-documentation {
+
+    background: #f1f4f6;
+
+    padding: 40px;
+
+    margin-top: 40px;
+
+}
+
+.case-study-page .tool-tags {
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    gap: 10px;
+
+    margin: 30px 0;
+
+}
+
+.case-study-page .tool-tags span {
+
+    background: #ffffff;
+
+    border: 1px solid #dce2e8;
+
+    padding: 8px 14px;
+
+    font-size: 13px;
+
+    color: #071f38;
+
+}
+
+.case-study-page .dark-button {
+
+    display: inline-block;
+
+    background: #071f38;
+
+    color: #ffffff;
+
+    padding: 15px 25px;
+
+    font-size: 15px;
+
+    font-weight: bold;
+
+    margin-top: 15px;
+
+}
+
+.case-study-page .dark-button:hover {
+
+    background: #17638a;
+
+    text-decoration: none;
+
+}
+
+
+/* TABLES */
+
+.case-study-page table {
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+    margin: 30px 0;
+
+    font-size: 15px;
+
+}
+
+.case-study-page th {
+
+    background: #071f38;
+
+    color: #ffffff;
+
+    padding: 16px;
+
+    text-align: left;
+
+}
+
+.case-study-page td {
+
+    padding: 16px;
+
+    border-bottom: 1px solid #dce2e8;
+
+    vertical-align: top;
+
+}
+
+.case-study-page tbody tr:nth-child(even) {
+
+    background: #f1f4f6;
+
+}
+
+
+/* TABLET RESPONSIVE DESIGN */
+
+@media (max-width: 1050px) {
+
+    .case-study-page .article-header {
+
+        padding: 70px 7%;
+
+    }
+
+    .case-study-page .article-body {
+
+        padding: 50px 7%;
+
+    }
+
+    .case-study-page .question-grid,
+    .case-study-page .methodology-grid,
+    .case-study-page .medallion-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 640px) {
+
+    .case-study-page .article-header {
+
+        padding: 55px 6%;
+
+    }
+
+    .case-study-page .article-header h1 {
+
+        font-size: 38px;
+
+    }
+
+    .case-study-page .article-body {
+
+        padding: 35px 6%;
+
+    }
+
+    .case-study-page .question-grid,
+    .case-study-page .methodology-grid,
+    .case-study-page .strategy-grid,
+    .case-study-page .medallion-grid {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .case-study-page .executive-summary,
+    .case-study-page .technical-documentation,
+    .case-study-page .insight-panel {
+
+        padding: 25px;
+
+    }
+
+    .case-study-page .case-section {
+
+        padding: 35px 0;
+
+    }
+
+    .case-study-page .article-body h2 {
+
+        font-size: 30px;
+
+    }
+
+    .case-study-page .article-body h3 {
+
+        font-size: 25px;
+
+    }
+
+    .case-study-page th,
+    .case-study-page td {
+
+        padding: 10px;
+
+        overflow-wrap: anywhere;
+
+    }
+
+}
+
+/* Model Selection Highlight */
+
+.model-selection {
+    background-color: #f3f6f9;
+    border-left: 4px solid #051c2c;
+    padding: 32px;
+    margin: 32px 0;
+}
+
+.model-selection h3 {
+    font-family: Georgia, serif;
+    font-size: 26px;
+    font-weight: 500;
+    color: #051c2c;
+    margin-top: 0;
+    margin-bottom: 28px;
+    line-height: 1.4;
+}
+
+.model-comparison {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    padding-bottom: 24px;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.model-option {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.model-label {
+    font-size: 13px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #526477;
+}
+
+.model-value {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    font-weight: 500;
+    color: #051c2c;
+}
+
+.model-option span:last-child {
+    font-size: 15px;
+    color: #526477;
+}
+
+.model-selection p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #334155;
+}
+
+.model-selection strong {
+    color: #051c2c;
+}
+
+@media (max-width: 600px) {
+    .model-comparison {
+        grid-template-columns: 1fr;
+    }
+
+    .model-selection {
+        padding: 22px;
+    }
+}
+
+.model-selection p {
+    text-align: justify;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #334155;
+}
+.correlation-highlights {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    padding: 25px 0;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.model-selection h4 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    font-weight: 500;
+    color: #051c2c;
+    line-height: 1.5;
+}
+
+.correlation-highlights .model-value {
+    font-size: 44px;
+    color: #17658a;
+}
+
+.model-selection p {
+    text-align: justify;
+    line-height: 1.8;
+}
+
+.model-selection hr {
+    border: none;
+    border-top: 1px solid #cbd5e1;
+    margin: 30px 0;
+}
+
+.model-selection .analytical-note {
+    font-size: 14px;
+    color: #64748b;
+    font-style: italic;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .correlation-highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .model-selection p {
+        text-align: left;
+    }
+}
+
+/* Professional Profile */
+
+#professional-profile p:not(.eyebrow) {
+    text-align: justify;
+    max-width: 100%;
+    width: 100%;
+    line-height: 1.8;
+    margin-bottom: 24px;
+    hyphens: auto;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 768px) {
+    #professional-profile p:not(.eyebrow) {
+        text-align: left;
+        line-height: 1.7;
+    }
+}
+
+.capability-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 28px;
+}
+
+.capability-grid article {
+    grid-column: span 2;
+}
+
+.capability-grid article:nth-child(4),
+.capability-grid article:nth-child(5) {
+    grid-column: span 3;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+    .capability-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .capability-grid article,
+    .capability-grid article:nth-child(4),
+    .capability-grid article:nth-child(5) {
+        grid-column: span 1;
+    }
+
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .capability-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* =========================================
+   AREAS OF EXPERTISE
+========================================= */
+
+.expertise-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    margin-top: 40px;
+    align-items: stretch;
+}
+
+.expertise-grid article {
+    background-color: #eff2f4;
+    border-top: 3px solid #17658a;
+    padding: 35px 28px;
+}
+
+.expertise-grid article span {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: #17658a;
+    margin-bottom: 28px;
+}
+
+.expertise-grid article h3 {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    font-weight: 500;
+    color: #051c2c;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.expertise-grid article p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #334155;
+    margin-bottom: 22px;
+}
+
+.expertise-grid article ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+.expertise-grid article li {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #334155;
+    margin-bottom: 5px;
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+    .expertise-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .expertise-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .expertise-grid article {
+        padding: 28px;
+    }
+}
+
+
+/* =========================================
+   CUSTOMER SEGMENTATION
+========================================= */
+
+.segmentation-figure {
+    margin: 40px 0 50px;
+}
+
+.segmentation-figure img {
+    display: block;
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    margin: 0 auto;
+}
+
+.segmentation-figure figcaption {
+    font-size: 13px;
+    line-height: 1.6;
+    color: #64748b;
+    font-style: italic;
+    margin-top: 15px;
+}
+
+
+/* CUSTOMER SEGMENT CARDS */
+
+.customer-segment-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 25px;
+    margin: 35px 0 60px;
+    align-items: stretch;
+}
+
+.customer-segment-card {
+    display: flex;
+    flex-direction: column;
+    background: #eff2f4;
+    border-top: 3px solid #17658a;
+    padding: 30px 25px;
+}
+
+.segment-label {
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #17658a;
+    margin-bottom: 15px;
+}
+
+.segment-stat {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 56px;
+    line-height: 1.1;
+    color: #17658a;
+    margin-bottom: 20px;
+}
+
+.customer-segment-card h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 27px;
+    line-height: 1.25;
+    color: #051c2c;
+    margin: 0 0 15px;
+    min-height: 70px;
+}
+
+.customer-segment-card .segment-revenue {
+    font-size: 15px;
+    font-weight: 600;
+    color: #17658a;
+    margin: 0 0 20px;
+}
+
+.segment-metrics {
+    border-top: 1px solid #cbd5df;
+    border-bottom: 1px solid #cbd5df;
+    padding: 15px 0;
+    margin-bottom: 25px;
+}
+
+.segment-metrics div {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 7px 0;
+    font-size: 15px;
+    color: #334155;
+}
+
+.segment-metrics strong {
+    color: #051c2c;
+}
+
+.customer-segment-card h4 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+    color: #051c2c;
+    margin: 0 0 15px;
+}
+
+.customer-segment-card p {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #334155;
+    text-align: left;
+}
+
+.customer-segment-card ul {
+    padding-left: 20px;
+    margin: 15px 0 30px;
+}
+
+.customer-segment-card li {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #334155;
+    margin-bottom: 10px;
+}
+
+.segment-objective {
+    margin-top: auto;
+    border-top: 1px solid #cbd5df;
+    padding-top: 20px;
+}
+
+.segment-objective strong {
+    font-size: 13px;
+    color: #17658a;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.segment-objective p {
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+
+/* KEY COMMERCIAL FINDINGS */
+
+.segmentation-findings {
+    margin: 60px 0;
+}
+
+.segmentation-finding {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 30px;
+    padding: 30px 0;
+    border-bottom: 1px solid #d8e0e6;
+}
+
+.finding-stat {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 46px;
+    line-height: 1.2;
+    color: #17658a;
+}
+
+.finding-content h4 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 25px;
+    line-height: 1.4;
+    color: #051c2c;
+    margin: 0 0 15px;
+}
+
+.finding-content p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #334155;
+    text-align: justify;
+}
+
+
+/* COMMERCIAL RESOURCE ALLOCATION */
+
+.commercial-framework {
+    margin: 60px 0;
+}
+
+.commercial-framework-row {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    gap: 30px;
+    padding: 25px 0;
+    border-bottom: 1px solid #d8e0e6;
+}
+
+.framework-action {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    color: #17658a;
+}
+
+.commercial-framework-row h4 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 23px;
+    color: #051c2c;
+    margin: 0 0 10px;
+}
+
+.commercial-framework-row p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #334155;
+    margin-bottom: 0;
+}
+
+
+/* ANALYTICAL LIMITATIONS */
+
+.segmentation-note {
+    background: #f4f6f8;
+    border-left: 3px solid #17658a;
+    padding: 25px 30px;
+    margin: 40px 0;
+}
+
+.segmentation-note h4 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    color: #051c2c;
+    margin: 0 0 15px;
+}
+
+.segmentation-note p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #475569;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1024px) {
+
+    .customer-segment-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .customer-segment-card h3 {
+        min-height: auto;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .segmentation-finding,
+    .commercial-framework-row {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .segment-stat {
+        font-size: 48px;
+    }
+
+    .finding-stat {
+        font-size: 38px;
+    }
+
+    .finding-content p {
+        text-align: left;
+    }
+
+    .customer-segment-card {
+        padding: 25px;
+    }
+
+}
+/* =========================================
+   CUSTOMER SEGMENTATION — SECTION ALIGNMENT
+========================================= */
+
+#customer-segmentation {
+    width: 100%;
+    max-width: none;
+    box-sizing: border-box;
+
+    margin: 60px 0;
+    padding: 0;
+
+    background: transparent;
+}
+
+/* Section headline */
+
+#customer-segmentation > h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #051c2c;
+    font-size: clamp(32px, 4vw, 52px);
+    line-height: 1.2;
+    max-width: 100%;
+    margin: 25px 0 30px;
+}
+
+/* Section description */
+
+#customer-segmentation > p:not(.eyebrow) {
+    width: 100%;
+    max-width: 100%;
+    font-size: 17px;
+    line-height: 1.8;
+    text-align: justify;
+    margin: 0 0 24px;
+    color: #334155;
+}
+
+/* Section label */
+
+#customer-segmentation > .eyebrow {
+    color: #17658a;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin: 0 0 20px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 768px) {
+
+    #customer-segmentation {
+        margin: 40px 0;
+        padding: 0;
+    }
+
+    #customer-segmentation > p:not(.eyebrow) {
+        text-align: left;
+    }
+
+}
+
+/* ========================================
+   REVENUE CONCENTRATION INSIGHTS
+======================================== */
+
+.revenue-insights {
+    width: 100%;
+    margin: 55px 0;
+    box-sizing: border-box;
+}
+
+.revenue-insights h3 {
+    font-family: Georgia, serif;
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 500;
+    color: #051C2C;
+    line-height: 1.35;
+    margin-bottom: 28px;
+}
+
+.revenue-insights p {
+    color: #344054;
+    font-size: 17px;
+    line-height: 1.85;
+    margin-bottom: 22px;
+}
+
+
+/* KEY METRICS */
+
+.revenue-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    margin: 40px 0 55px;
+}
+
+.revenue-metric {
+    border-top: 3px solid #17658A;
+    padding: 28px 0;
+}
+
+.revenue-number {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: clamp(42px, 5vw, 72px);
+    font-weight: 400;
+    color: #17658A;
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+.revenue-metric p {
+    font-size: 17px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
+/* COMMERCIAL STRATEGIES */
+
+.revenue-strategy {
+    margin: 40px 0 50px;
+}
+
+.revenue-action {
+    display: grid;
+    grid-template-columns: 80px minmax(0, 1fr);
+    gap: 30px;
+    padding: 35px 0;
+    border-top: 1px solid #CBD5E1;
+}
+
+.action-number {
+    font-family: Georgia, serif;
+    font-size: 46px;
+    color: #17658A;
+    line-height: 1.2;
+}
+
+.revenue-action h4 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    font-weight: 500;
+    color: #051C2C;
+    margin: 0 0 18px;
+}
+
+.revenue-action p {
+    font-size: 17px;
+    line-height: 1.85;
+    text-align: justify;
+    margin-bottom: 18px;
+}
+
+
+/* ANALYTICAL LIMITATIONS */
+
+.revenue-insights .analytical-note {
+    font-size: 15px;
+    color: #64748B;
+    line-height: 1.8;
+    margin-top: 25px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .revenue-metrics {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .revenue-action {
+        grid-template-columns: 45px minmax(0, 1fr);
+        gap: 18px;
+    }
+
+    .action-number {
+        font-size: 32px;
+    }
+
+    .revenue-action h4 {
+        font-size: 23px;
+    }
+
+    .revenue-action p {
+        text-align: left;
+    }
+
+}
+
+/* ==========================================
+   REGIONAL CUSTOMER INTELLIGENCE
+========================================== */
+
+.regional-heading {
+    font-family: Georgia, serif;
+    font-size: clamp(28px, 3vw, 38px);
+    font-weight: 500;
+    color: #051c2c;
+    line-height: 1.35;
+    margin: 55px 0 30px;
+}
+
+
+/* REGIONAL KEY METRICS */
+
+.regional-metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    margin: 35px 0 50px;
+}
+
+.regional-metric {
+    background: #eff2f4;
+    border-top: 3px solid #17658a;
+    padding: 32px;
+    box-sizing: border-box;
+}
+
+.regional-metric span {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: clamp(44px, 5vw, 68px);
+    color: #17658a;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.regional-metric h4 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 500;
+    color: #051c2c;
+    margin: 0 0 20px;
+}
+
+.regional-metric p {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #344054;
+    margin: 0;
+}
+
+
+/* OVERALL BENCHMARK */
+
+.regional-benchmark {
+    border-top: 1px solid #cbd5e1;
+    border-bottom: 1px solid #cbd5e1;
+    padding: 30px 0;
+    margin: 45px 0;
+}
+
+.regional-benchmark h3 {
+    font-family: Georgia, serif;
+    font-size: 28px;
+    color: #051c2c;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+
+.benchmark-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.benchmark-grid span {
+    font-family: Georgia, serif;
+    font-size: 42px;
+    color: #17658a;
+}
+
+.benchmark-grid p {
+    font-size: 16px;
+    color: #344054;
+    margin-top: 12px;
+}
+
+
+/* REGIONAL STRATEGY CARDS */
+
+.regional-strategy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    margin: 40px 0 60px;
+    align-items: stretch;
+}
+
+.regional-strategy-card {
+    display: flex;
+    flex-direction: column;
+    background: #eff2f4;
+    border-top: 3px solid #17658a;
+    padding: 35px;
+    box-sizing: border-box;
+}
+
+.regional-strategy-card .regional-label {
+    color: #17658a;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+.regional-strategy-card h3 {
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: #051c2c;
+    margin: 0 0 22px;
+}
+
+.regional-strategy-card .regional-highlight {
+    font-size: 20px;
+    font-weight: 700;
+    color: #17658a;
+    margin-bottom: 25px;
+}
+
+.regional-strategy-card p {
+    font-size: 16px;
+    color: #344054;
+    line-height: 1.85;
+    margin-bottom: 20px;
+}
+
+.regional-strategy-card h4 {
+    font-size: 15px;
+    font-weight: 700;
+    color: #051c2c;
+    margin: 20px 0;
+}
+
+.regional-strategy-card ul {
+    padding-left: 20px;
+    margin: 0 0 30px;
+}
+
+.regional-strategy-card li {
+    font-size: 16px;
+    line-height: 1.8;
+    color: #344054;
+    margin-bottom: 12px;
+}
+
+
+/* BUSINESS OBJECTIVE */
+
+.regional-objective {
+    margin-top: auto;
+    padding-top: 20px;
+    border-top: 1px solid #cbd5e1;
+}
+
+.regional-objective h4 {
+    color: #17658a;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.regional-objective p {
+    margin-bottom: 0;
+}
+
+
+/* ANALYTICAL LIMITATIONS */
+
+.regional-analytical-note {
+    font-size: 15px !important;
+    color: #64748b;
+    line-height: 1.8;
+    margin-top: 25px;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .regional-metrics,
+    .regional-strategy-grid,
+    .benchmark-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .regional-strategy-card,
+    .regional-metric {
+        padding: 25px;
+    }
+
+    .regional-strategy-card h3 {
+        font-size: 26px;
+    }
+
+}
+
+/* =========================================
+   EXECUTIVE SUMMARY
+========================================= */
+
+.executive-summary {
+    background-color: #EFF2F4;
+    padding: 50px 45px;
+    margin: 50px 0;
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+}
+
+/* Executive summary label */
+
+.executive-summary .eyebrow {
+    color: #17658A;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+/* Main headline */
+
+.executive-summary h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 400;
+    line-height: 1.25;
+    color: #051C2C;
+    margin: 0 0 30px;
+    max-width: 100%;
+}
+
+/* Paragraph formatting */
+
+.executive-summary p:not(.eyebrow) {
+    font-size: 17px;
+    line-height: 1.85;
+    color: #344354;
+    margin-bottom: 22px;
+    max-width: 100%;
+    width: 100%;
+    text-align: justify;
+    hyphens: auto;
+}
+
+/* Highlight important findings */
+
+.executive-summary strong {
+    color: #051C2C;
+    font-weight: 700;
+}
+
+/* Analytical consideration */
+
+.executive-summary p:last-child {
+    border-top: 1px solid #CCD5DD;
+    padding-top: 22px;
+    margin-top: 30px;
+    margin-bottom: 0;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #607286;
+}
+
+/* Mobile responsive design */
+
+@media (max-width: 768px) {
+
+    .executive-summary {
+        padding: 30px 22px;
+        margin: 30px 0;
+    }
+
+    .executive-summary h2 {
+        font-size: 32px;
+    }
+
+    .executive-summary p:not(.eyebrow) {
+        font-size: 16px;
+        text-align: left;
+        line-height: 1.75;
+    }
+}
+
+/* =========================================
+   PROFESSIONAL EXPERIENCE
+========================================= */
+
+.professional-experience {
+    margin-top: 65px;
+    padding-top: 35px;
+    border-top: 1px solid #c5cfd8;
+}
+
+.professional-experience .eyebrow {
+    color: #17658a;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 20px;
+}
+
+.experience-heading {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 38px;
+    font-weight: 400;
+    color: #081f36;
+    line-height: 1.3;
+    margin-bottom: 35px;
+}
+
+.experience-list {
+    border-top: 1px solid #c5cfd8;
+}
+
+.experience-item {
+    padding: 30px 0;
+    border-bottom: 1px solid #c5cfd8;
+}
+
+.experience-item h4 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: #081f36;
+    line-height: 1.4;
+    margin: 0 0 8px;
+}
+
+.experience-item .company-brand {
+    font-size: 17px;
+    color: #526171;
+    line-height: 1.6;
+    margin: 0 0 8px;
+}
+
+.experience-item .experience-role {
+    font-size: 18px;
+    font-weight: 500;
+    color: #17658a;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.experience-link {
+    display: inline-block;
+    margin-top: 30px;
+    color: #17658a;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    line-height: 1.6;
+}
+
+.experience-link:hover {
+    text-decoration: underline;
+}
+
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+
+    .professional-experience {
+        margin-top: 40px;
+        padding-top: 25px;
+    }
+
+    .experience-heading {
+        font-size: 30px;
+    }
+
+    .experience-item h4 {
+        font-size: 24px;
+    }
+
+    .experience-item .experience-role {
+        font-size: 16px;
+    }
+
+    .experience-item {
+        padding: 24px 0;
+    }
+}
+
+/* ==========================================
+   CASE STUDY — ANALYTICAL SECTIONS
+========================================== */
+
+.analysis-section {
+
+    margin: 80px 0;
+    padding: 0;
+
+}
+
+
+/* Section number and category */
+
+.analysis-section .section-label {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+
+    color: #17658A;
+
+    margin-bottom: 28px;
+
+}
+
+
+/* Main business question */
+
+.analysis-section h2 {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(32px, 4vw, 52px);
+    font-weight: 400;
+
+    line-height: 1.2;
+
+    letter-spacing: -0.8px;
+
+    color: #0B2039;
+
+    margin-top: 0;
+    margin-bottom: 32px;
+
+}
+
+
+/* Section introduction */
+
+.analysis-section .section-intro {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 18px;
+    line-height: 1.9;
+
+    color: #344354;
+
+    text-align: justify;
+
+    margin-bottom: 45px;
+
+}
+
+
+/* ==========================================
+   EXHIBIT
+========================================== */
+
+.analysis-section .exhibit {
+
+    margin: 45px 0;
+
+    padding: 35px 0;
+
+    border-top: 2px solid #0B2039;
+    border-bottom: 1px solid #D5DDE5;
+
+}
+
+
+.analysis-section .exhibit-label {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 12px;
+    font-weight: 700;
+
+    letter-spacing: 2px;
+
+    color: #17658A;
+
+    margin-bottom: 18px;
+
+}
+
+
+.analysis-section .exhibit h3 {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 28px;
+    font-weight: 400;
+
+    line-height: 1.4;
+
+    color: #0B2039;
+
+    margin-bottom: 10px;
+
+}
+
+
+.analysis-section .exhibit-description {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 14px;
+
+    color: #64748B;
+
+    margin-bottom: 25px;
+
+}
+
+
+.analysis-section .exhibit img {
+
+    display: block;
+
+    width: 100%;
+    height: auto;
+
+    margin: 30px auto;
+
+}
+
+
+.analysis-section .exhibit figcaption {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+
+    color: #64748B;
+
+    margin-top: 25px;
+
+}
+
+
+/* ==========================================
+   KEY INSIGHTS
+========================================== */
+
+.analysis-section .key-insights {
+
+    margin-top: 45px;
+
+}
+
+
+/* Insight-led headline */
+
+.analysis-section .insight-headline {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(25px, 3vw, 34px);
+    font-weight: 400;
+
+    line-height: 1.4;
+
+    color: #0B2039;
+
+    margin-top: 0;
+    margin-bottom: 30px;
+
+}
+
+
+/* Business finding, commercial implication,
+   and recommended action */
+
+.analysis-section .key-insights h4 {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    color: #344354;
+
+    margin-top: 30px;
+    margin-bottom: 18px;
+
+}
+
+
+/* Insight paragraphs */
+
+.analysis-section .key-insights p:not(.section-label) {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 17px;
+
+    line-height: 1.9;
+
+    color: #344354;
+
+    text-align: justify;
+
+    margin-bottom: 20px;
+
+}
+
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 768px) {
+
+    .analysis-section {
+
+        margin: 50px 0;
+
+    }
+
+    .analysis-section h2 {
+
+        font-size: 34px;
+
+    }
+
+    .analysis-section .section-intro {
+
+        font-size: 16px;
+        text-align: left;
+
+    }
+
+    .analysis-section .insight-headline {
+
+        font-size: 26px;
+
+    }
+
+    .analysis-section .key-insights p:not(.section-label) {
+
+        font-size: 15px;
+        text-align: left;
+
+    }
+
+    .analysis-section .exhibit h3 {
+
+        font-size: 23px;
+
+    }
+
+}
+
+/* ==========================================
+   MARKET SIZE — KEY METRICS
+========================================== */
+
+.market-metrics {
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 30px;
+
+    margin: 35px 0;
+
+    padding: 25px 0;
+
+    border-top: 1px solid #D5DDE5;
+    border-bottom: 1px solid #D5DDE5;
+
+}
+
+.market-metric {
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+
+}
+
+.metric-value {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(30px, 4vw, 48px);
+    font-weight: 400;
+
+    color: #17658A;
+
+    line-height: 1.2;
+
+}
+
+.metric-label {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 15px;
+    font-weight: 500;
+
+    color: #344354;
+
+}
+
+
+/* KEY INSIGHTS — COMPACT SPACING */
+
+.analysis-section .key-insights .section-label {
+
+    color: #17658A;
+
+    font-size: 13px;
+
+    letter-spacing: 2.5px;
+
+}
+
+.analysis-section .key-insights h4 {
+
+    margin-top: 25px;
+    margin-bottom: 10px;
+
+    font-size: 17px;
+
+    color: #051C2C;
+
+}
+
+.analysis-section .key-insights p:not(.section-label) {
+
+    font-size: 17px;
+
+    line-height: 1.8;
+
+    margin-bottom: 15px;
+
+    text-align: left;
+
+}
+
+.analysis-section .key-insights strong {
+
+    color: #051C2C;
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .market-metrics {
+
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+
+    }
+
+    .metric-value {
+
+        font-size: 36px;
+
+    }
+
+}
+
+/* ==========================================
+   REGIONAL GROWTH EXHIBIT
+========================================== */
+
+.growth-exhibit-image {
+
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+
+    display: block;
+
+    margin: 20px auto;
+
+}
+
+
+/* EXHIBIT SUBTITLE */
+
+.exhibit-subtitle {
+
+    font-size: 16px;
+    color: #344354;
+
+    line-height: 1.6;
+
+    margin-top: 10px;
+    margin-bottom: 15px;
+
+}
+
+
+/* ANALYTICAL CONSIDERATION */
+
+.analytical-consideration {
+
+    background-color: #EFF3F6;
+
+    border-left: 4px solid #17658A;
+
+    padding: 25px 30px;
+
+    margin-top: 35px;
+    margin-bottom: 25px;
+
+}
+
+.analytical-consideration h3 {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 26px;
+    font-weight: 400;
+
+    color: #0B2039;
+
+    margin-top: 0;
+    margin-bottom: 15px;
+
+}
+
+.analytical-consideration p {
+
+    font-size: 16px;
+    line-height: 1.8;
+
+    color: #344354;
+
+    margin: 0;
+
+}
+
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 768px) {
+
+    .growth-exhibit-image {
+
+        width: 100%;
+        margin: 15px auto;
+
+    }
+
+    .analytical-consideration {
+
+        padding: 20px;
+
+    }
+
+}
+
+/* ==========================================
+   RELATIVE PERFORMANCE — ANALYTICAL FORMULA
+========================================== */
+
+.performance-formula {
+
+    background-color: #EFF3F6;
+
+    border-left: 4px solid #17658A;
+
+    padding: 25px 30px;
+
+    margin: 30px 0 40px;
+
+}
+
+.performance-formula h3 {
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 25px;
+    font-weight: 400;
+
+    color: #0B2039;
+
+    margin: 0 0 12px;
+
+}
+
+.performance-formula p {
+
+    font-size: 18px;
+    line-height: 1.7;
+
+    color: #344354;
+
+    margin: 0;
+
+}
+
+@media (max-width: 768px) {
+
+    .performance-formula {
+
+        padding: 20px;
+
+    }
+
+    .performance-formula h3 {
+
+        font-size: 22px;
+
+    }
+
+    .performance-formula p {
+
+        font-size: 16px;
+
+    }
+
+}
+/* ======================================
+   REGIONAL COMMERCIAL OPPORTUNITY
+   ====================================== */
+
+
+/* Opportunity matrix image */
+
+.opportunity-matrix-image {
+    width: 100%;
+    max-width: 950px;
+    height: auto;
+    display: block;
+    margin: 30px auto;
+}
+
+
+/* Strategic section heading */
+
+.strategy-section-title {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.35;
+    color: #051c2c;
+    margin: 50px 0 28px;
+}
+
+
+/* Two-column strategic grid */
+
+.regional-strategy-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+    margin: 30px 0 50px;
+}
+
+
+/* Individual strategy cards */
+
+.regional-strategy-card {
+    background: #eff3f6;
+    border-top: 3px solid #17658a;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+}
+
+
+/* Strategy number */
+
+.regional-strategy-card .strategy-number {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    color: #17658a;
+    text-transform: uppercase;
+    margin: 0 0 20px;
+}
+
+
+/* Strategy heading */
+
+.regional-strategy-card h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    font-weight: 500;
+    line-height: 1.3;
+    color: #051c2c;
+    margin: 0 0 12px;
+}
+
+
+/* Regional names */
+
+.regional-strategy-card .strategy-region {
+    font-size: 16px;
+    font-weight: 600;
+    color: #344354;
+    margin: 0 0 22px;
+    text-align: left;
+}
+
+
+/* Main numerical metric */
+
+.strategy-metric {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(28px, 3.5vw, 42px);
+    font-weight: 500;
+    line-height: 1.2;
+    color: #17658a;
+    margin-bottom: 8px;
+}
+
+
+/* Metric description */
+
+.regional-strategy-card .strategy-metric-label {
+    font-size: 13px;
+    color: #526477;
+    margin: 0 0 24px;
+    text-align: left;
+}
+
+
+/* Business finding and commercial action */
+
+.regional-strategy-card h4 {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    color: #051c2c;
+    margin: 16px 0 8px;
+}
+
+
+/* Card paragraph formatting */
+
+.regional-strategy-card p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 15px;
+    line-height: 1.8;
+    color: #344354;
+    text-align: left;
+    margin: 0 0 18px;
+}
+
+
+/* Business objective */
+
+.strategy-objective {
+    border-top: 1px solid #c8d4df;
+    padding-top: 20px;
+    margin-top: auto;
+}
+
+.strategy-objective strong {
+    font-size: 14px;
+    color: #17658a;
+}
+
+.strategy-objective p {
+    margin: 8px 0 0;
+}
+
+
+/* Overall commercial conclusion */
+
+.regional-commercial-conclusion {
+    border-top: 1px solid #c8d4df;
+    padding-top: 35px;
+    margin: 45px 0;
+}
+
+.regional-commercial-conclusion h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #051c2c;
+    margin: 20px 0;
+}
+
+.regional-commercial-conclusion p {
+    line-height: 1.8;
+    color: #344354;
+}
+
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+
+    .regional-strategy-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .regional-strategy-card {
+        padding: 24px;
+    }
+
+    .regional-strategy-card h3 {
+        font-size: 25px;
+    }
+
+    .strategy-metric {
+        font-size: 34px;
+    }
+
+    .strategy-section-title,
+    .regional-commercial-conclusion h3 {
+        font-size: 26px;
+    }
+
+}
